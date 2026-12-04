@@ -52,6 +52,8 @@ scoreboard objectives remove countdown
 scoreboard objectives remove deaths
 scoreboard objectives remove timer
 scoreboard objectives remove gamemode
-scoreboard objectives remove players
 scoreboard objectives remove start
+scoreboard objectives remove reset
 scoreboard objectives remove phase
+scoreboard objectives remove ability
+scoreboard objectives remove death_cooldown
