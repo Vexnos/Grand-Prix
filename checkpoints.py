@@ -181,6 +181,9 @@ def compile_checkpoints(course):
             checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']}] speed 40 1 false")
             checkpoints_lines.append(f"execute if score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']}] luck 20 0 true")
             checkpoints_lines.append(f"execute if score #mode gamemode matches 4 run effect give @a[tag=!{checkpoint['id']},tag=president] luck 20 0 true")
+            checkpoints_lines.append("# Clear death tps")
+            checkpoints_lines.append("clear @s nether_star[custom_data={deathtp:yes}]")
+            checkpoints_lines.append("kill @e[type=item,nbt={Item:{id:\"minecraft:nether_star\",components:{\"minecraft:custom_data\":{deathtp:\"yes\"}}}}]")
         with open(f"{CHECKPOINTS_PATH}{checkpoint['id']}.mcfunction", "w") as file:
             file.write("\n".join(checkpoints_lines))
 
