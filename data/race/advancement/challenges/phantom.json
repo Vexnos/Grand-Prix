@@ -20,7 +20,7 @@
     },
     "parent": "race:root",
     "criteria": {
-        "root": {
+        "die_to_phantom_in_ataraxia": {
             "trigger": "minecraft:entity_killed_player",
             "conditions": {
                 "entity": {

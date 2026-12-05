@@ -18,7 +18,7 @@
     },
     "parent": "race:root",
     "criteria": {
-        "first_kill": {
+        "kill_a_player": {
             "trigger": "minecraft:tick",
             "conditions": {
                 "player": {

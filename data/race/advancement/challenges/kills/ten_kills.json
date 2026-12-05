@@ -23,7 +23,7 @@
     },
     "parent": "race:challenges/kills/five_kills",
     "criteria": {
-        "ten_kills": {
+        "kill_ten_players": {
             "trigger": "minecraft:tick",
             "conditions": {
                 "player": {

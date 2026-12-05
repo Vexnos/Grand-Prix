@@ -18,7 +18,7 @@
     },
     "parent": "race:root",
     "criteria": {
-        "root": {
+        "die_to_fall_damage_in_amaria": {
             "trigger": "minecraft:impossible"
         }
     }

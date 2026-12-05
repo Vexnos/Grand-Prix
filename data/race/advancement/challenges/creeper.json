@@ -20,7 +20,7 @@
     },
     "parent": "race:root",
     "criteria": {
-        "root": {
+        "die_to_creeper_in_felden": {
             "trigger": "minecraft:entity_killed_player",
             "conditions": {
                 "entity": {
