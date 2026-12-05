@@ -5,7 +5,7 @@
 #
 # Give Item
 #
-give @s nether_star[custom_name={text:"TP to Last Death",color:"green",italic:false},custom_data={deathtp:"yes"},consumable={animation:trident,consume_seconds:0.05}]
+give @s nether_star[custom_name={text:"TP to Last Death",color:"green",italic:false},custom_data={deathtp:"yes"},consumable={animation:trident,consume_seconds:0.05},max_stack_size=1]
 #
 # Tellraw
 #

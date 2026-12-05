@@ -1,6 +1,6 @@
 #
 # Description: Teleport player to last death location
-# Called by: race:deaths/teleport/deathtp
+# Called by: race:deaths/deathpoint/location
 # Entity @s: Player
 #
 # Sound

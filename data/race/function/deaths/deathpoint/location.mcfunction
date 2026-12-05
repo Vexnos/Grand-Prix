@@ -1,6 +1,6 @@
 #
 # Description: Get player's last death location
-# Called by: race:deaths/teleport/lastdeath
+# Called by: Player
 # Entity @s: Player
 #
 # Revoke advancement
@@ -16,4 +16,4 @@ data modify storage race:coords dimension set from entity @s LastDeathLocation.d
 #
 # Call macro function with stored player location
 #
-function race:deaths/teleport/teleport with storage race:coords
+function race:deaths/deathpoint/teleport with storage race:coords
