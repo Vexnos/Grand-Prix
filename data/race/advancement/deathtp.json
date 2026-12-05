@@ -15,6 +15,6 @@
         }
     },
     "rewards": {
-        "function": "race:deaths/teleport/deathtp"
+        "function": "race:deaths/deathpoint/location"
     }
 }
