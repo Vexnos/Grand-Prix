@@ -1,0 +1,44 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_sword",
+            "components": {
+                "minecraft:enchantment_glint_override": true
+            }
+        },
+        "title": {
+            "text": "Killionaire!",
+            "color": "red",
+            "type": "text"
+        },
+        "description": {
+            "text": "Kill 10 Players",
+            "color": "dark_red",
+            "type": "text"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "race:root",
+    "criteria": {
+        "ten_kills": {
+            "trigger": "minecraft:tick",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "kills": {
+                            "min": 10
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 1000
+    }
+}

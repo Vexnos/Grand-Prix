@@ -5,10 +5,12 @@
         },
         "title": {
             "text": "Cydonia",
+            "color": "gold",
             "type": "text"
         },
         "description": {
             "text": "Kill a player in Cydonia",
+            "color": "gold",
             "type": "text"
         },
         "frame": "challenge",

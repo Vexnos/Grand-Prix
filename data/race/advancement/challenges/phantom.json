@@ -5,10 +5,12 @@
         },
         "title": {
             "text": "Do It For the Vine",
+            "color": "dark_green",
             "type": "text"
         },
         "description": {
             "text": "Die to a Phantom in Ataraxia",
+            "color": "dark_green",
             "type": "text"
         },
         "frame": "challenge",
