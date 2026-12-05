@@ -4,5 +4,57 @@
         "min_format": [121, 0],
         "max_format": [121, 0],
         "description": "Version: 26.3"
+    },
+    "filter": {
+        "block": [
+            {
+                "namespace": "minecraft",
+                "path": "recipe/diamond_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/combat/diamond_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "recipe/netherite_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/combat/netherite_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "recipe/golden_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/combat/golden_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "recipe/iron_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/combat/iron_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "recipe/copper_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/combat/copper_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "recipe/wooden_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/combat/wooden_spear"
+            }
+        ]
     }
 }
