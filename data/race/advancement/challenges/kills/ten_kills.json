@@ -12,7 +12,7 @@
             "type": "text"
         },
         "description": {
-            "text": "Kill 10 Players",
+            "text": "Kill 10 other players",
             "color": "dark_red",
             "type": "text"
         },
@@ -21,7 +21,7 @@
         "announce_to_chat": true,
         "hidden": true
     },
-    "parent": "race:root",
+    "parent": "race:challenges/kills/five_kills",
     "criteria": {
         "ten_kills": {
             "trigger": "minecraft:tick",
@@ -39,6 +39,7 @@
         }
     },
     "rewards": {
-        "experience": 1000
+        "experience": 1000,
+        "loot": "race:ten_kills"
     }
 }

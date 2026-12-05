@@ -1,0 +1,39 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:stone_sword"
+        },
+        "title": {
+            "text": "Player Hunter",
+            "type": "text"
+        },
+        "description": {
+            "text": "Kill another player",
+            "type": "text"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "race:root",
+    "criteria": {
+        "first_kill": {
+            "trigger": "minecraft:tick",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "kills": {
+                            "min": 1
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 50
+    }
+}

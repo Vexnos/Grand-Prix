@@ -1,0 +1,30 @@
+{
+    "type": "minecraft:advancement_reward",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "enchanted_golden_apple",
+                    "weight": 2
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "potion",
+                    "weight": 2,
+                    "modifier": {
+                        "type": "minecraft:set_potion",
+                        "id": "minecraft:strong_strength"
+                    }
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "totem_of_undying",
+                    "weight": 1
+                }
+            ]
+        }
+    ],
+    "random_sequence": "race:ten_kills"
+}

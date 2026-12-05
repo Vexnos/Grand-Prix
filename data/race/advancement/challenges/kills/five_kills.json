@@ -1,0 +1,39 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond_sword"
+        },
+        "title": {
+            "text": "Killtacular",
+            "type": "text"
+        },
+        "description": {
+            "text": "Kill 5 other players",
+            "type": "text"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "race:challenges/kills/triple_kill",
+    "criteria": {
+        "five_kills": {
+            "trigger": "minecraft:tick",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "kills": {
+                            "min": 5
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 100
+    }
+}

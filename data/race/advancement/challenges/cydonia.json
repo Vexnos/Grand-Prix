@@ -4,7 +4,7 @@
             "id": "minecraft:dead_bush"
         },
         "title": {
-            "text": "Cydonia",
+            "text": "Cydonia'd",
             "color": "gold",
             "type": "text"
         },
@@ -18,9 +18,9 @@
         "announce_to_chat": true,
         "hidden": true
     },
-    "parent": "race:root",
+    "parent": "race:challenges/kills/first_kill",
     "criteria": {
-        "root": {
+        "kill_player_in_cydonia": {
             "trigger": "minecraft:player_killed_entity",
             "conditions": {
                 "player": {
@@ -53,5 +53,8 @@
                 }
             }
         }
+    },
+    "rewards": {
+        "experience": 100
     }
 }
