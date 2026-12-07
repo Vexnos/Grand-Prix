@@ -1,15 +1,5 @@
 {
     "criteria": {
-        "has_resource_blocks": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "#race:resource_blocks"
-                    }
-                ]
-            }
-        },
         "has_boat": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -43,7 +33,6 @@
     },
     "requirements": [
         [
-            "has_resource_blocks",
             "has_boat",
             "has_elytra",
             "has_saddle"

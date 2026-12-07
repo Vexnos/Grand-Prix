@@ -9,7 +9,6 @@ advancement revoke @s only race:illegal_item_detection
 #
 # Clear Items
 #
-clear @s #race:resource_blocks
 clear @s #minecraft:boats
 clear @s elytra
 clear @s saddle
