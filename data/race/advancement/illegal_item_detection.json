@@ -1,0 +1,55 @@
+{
+    "criteria": {
+        "has_resource_blocks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "#race:resource_blocks"
+                    }
+                ]
+            }
+        },
+        "has_boat": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "#minecraft:boats"
+                    }
+                ]
+            }
+        },
+        "has_elytra": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:elytra"
+                    }
+                ]
+            }
+        },
+        "has_saddle": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:saddle"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_resource_blocks",
+            "has_boat",
+            "has_elytra",
+            "has_saddle"
+        ]
+    ],
+    "rewards": {
+        "function": "race:clear_illegal_items"
+    }
+}
