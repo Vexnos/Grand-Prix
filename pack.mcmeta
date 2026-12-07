@@ -57,6 +57,14 @@
             },
             {
                 "namespace": "minecraft",
+                "path": "recipe/saddle"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/combat/saddle"
+            },
+            {
+                "namespace": "minecraft",
                 "path": "advancement/end/dragon_egg"
             }
         ]
