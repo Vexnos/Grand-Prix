@@ -1,0 +1,155 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:skeleton_skull"
+        },
+        "title": {
+            "text": "High Treason",
+            "type": "text"
+        },
+        "description": {
+            "text": "Sit on a Throne",
+            "type": "text"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "race:root",
+    "criteria": {
+        "sit_on_a_throne": {
+            "trigger": "minecraft:tick",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:any_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:the_nether",
+                                "position": {
+                                    "x": {
+                                        "min": -204,
+                                        "max": -203
+                                    },
+                                    "y": {
+                                        "min": 83,
+                                        "max": 84
+                                    },
+                                    "z": {
+                                        "min": -998,
+                                        "max": -997
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:overworld",
+                                "position": {
+                                    "x": {
+                                        "min": -622,
+                                        "max": -621
+                                    },
+                                    "y": {
+                                        "min": 117,
+                                        "max": 118
+                                    },
+                                    "z": {
+                                        "min": 579,
+                                        "max": 580
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:the_end",
+                                "position": {
+                                    "x": {
+                                        "min": -1113,
+                                        "max": -1111
+                                    },
+                                    "y": {
+                                        "min": 56,
+                                        "max": 57
+                                    },
+                                    "z": {
+                                        "min": -469,
+                                        "max": -468
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:overworld",
+                                "position": {
+                                    "x": {
+                                        "min": -55,
+                                        "max": -54
+                                    },
+                                    "y": {
+                                        "min": 51,
+                                        "max": 52
+                                    },
+                                    "z": {
+                                        "min": 2470,
+                                        "max": 2471
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:overworld",
+                                "position": {
+                                    "x": {
+                                        "min": 324,
+                                        "max": 325
+                                    },
+                                    "y": {
+                                        "min": 93,
+                                        "max": 94
+                                    },
+                                    "z": {
+                                        "min": 544,
+                                        "max": 545
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:overworld",
+                                "position": {
+                                    "x": {
+                                        "min": 327,
+                                        "max": 328
+                                    },
+                                    "y": {
+                                        "min": 93,
+                                        "max": 94
+                                    },
+                                    "z": {
+                                        "min": 544,
+                                        "max": 545
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 25
+    }
+}

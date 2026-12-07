@@ -1,0 +1,64 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:sugar_cane"
+        },
+        "title": {
+            "text": "A Promise to an Old Timer",
+            "type": "text"
+        },
+        "description": {
+            "text": "Harvest the Sugarcane",
+            "type": "text"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "race:root",
+    "criteria": {
+        "harvest_the_sugarcane": {
+            "trigger": "minecraft:tick",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_scores",
+                            "entity": "this",
+                            "scores": {
+                                "sugarcane_mined": {
+                                    "min": 1
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:overworld",
+                                "position": {
+                                    "x": {
+                                        "min": -2022,
+                                        "max": -1987
+                                    },
+                                    "y": {
+                                        "min": 96,
+                                        "max": 101
+                                    },
+                                    "z": {
+                                        "min": -1377,
+                                        "max": -1368 
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 75
+    }
+}
