@@ -1,0 +1,55 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:dragon_egg"
+        },
+        "title": {
+            "text": "What has it got in its pocketses?",
+            "type": "text"
+        },
+        "description": {
+            "text": "Steal the Dragon Egg from Etherea",
+            "type": "text"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "race:root",
+    "criteria": {
+        "steal_dragon_egg_from_etherea": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:dragon_egg"
+                    }
+                ],
+                "player": {
+                    "type": "minecraft:location_check",
+                    "predicate": {
+                        "dimension": "minecraft:overworld",
+                        "position": {
+                            "x": {
+                                "min": -2023,
+                                "max": -1893
+                            },
+                            "y": {
+                                "min": 123,
+                                "max": 200
+                            },
+                            "z": {
+                                "min": -990,
+                                "max": -890
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 10
+    }
+}
