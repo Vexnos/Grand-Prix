@@ -65,6 +65,14 @@
             },
             {
                 "namespace": "minecraft",
+                "path": "recipe/ender_chest"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/recipes/decorations/ender_chest"
+            },
+            {
+                "namespace": "minecraft",
                 "path": "advancement/end/dragon_egg"
             }
         ]
