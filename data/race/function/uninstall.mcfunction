@@ -58,3 +58,4 @@ scoreboard objectives remove phase
 scoreboard objectives remove ability
 scoreboard objectives remove death_cooldown
 scoreboard objectives remove kills
+scoreboard objectives remove sugarcane_mined

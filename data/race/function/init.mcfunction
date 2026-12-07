@@ -61,6 +61,7 @@ scoreboard objectives add phase dummy
 scoreboard objectives add ability dummy
 scoreboard objectives add death_cooldown minecraft.custom:time_since_death
 scoreboard objectives add kills minecraft.killed:minecraft.player
+scoreboard objectives add sugarcane_mined minecraft.mined:minecraft.sugar_cane
 scoreboard objectives setdisplay below_name health
 scoreboard players set #countdown countdown 0
 
