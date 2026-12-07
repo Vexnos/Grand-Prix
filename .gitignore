@@ -1,4 +1,4 @@
-amaria_volume.txt
+# Compiled Files
 /data/race/advancement/checkpoints/
 /data/race/function/setup/*
 /data/race/function/checkpoints.mcfunction
@@ -9,4 +9,10 @@ amaria_volume.txt
 /data/race/function/start/spawn_nautili.mcfunction
 /data/race/function/mount/teleportnautilus.mcfunction
 __pycache__
+
+# Each person should create their own players.json
 players.json
+
+# Features currently in testing
+/data/race/function/abilities/*
+/data/race/advancement/ability.json
