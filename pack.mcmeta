@@ -54,6 +54,10 @@
             {
                 "namespace": "minecraft",
                 "path": "advancement/recipes/combat/wooden_spear"
+            },
+            {
+                "namespace": "minecraft",
+                "path": "advancement/end/dragon_egg"
             }
         ]
     }
