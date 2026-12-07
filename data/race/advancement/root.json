@@ -5,7 +5,7 @@
             "components": {
                 "custom_model_data": {
                     "floats": [
-                        4
+                        3
                     ]
                 }
             }
@@ -19,7 +19,7 @@
             "type": "text",
             "color": "#01f4e3"
         },
-        "background": "minecraft:block/deepslate_bricks",
+        "background": "minecraft:block/ice",
         "frame": "goal",
         "show_toast": false,
         "announce_to_chat": false
