@@ -8,5 +8,7 @@ execute if score #startline phase matches 1 run effect give @a regeneration infi
 
 execute as @e[type=nautilus,predicate=race:is_nautilus_in_water] run kill @s
 
+execute as @a[scores={sugarcane_mined=1..}] run scoreboard players set @s sugarcane_mined 0
+
 # Loop the function
 schedule function race:main_10t 10t
