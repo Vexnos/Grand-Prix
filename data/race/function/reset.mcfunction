@@ -17,6 +17,7 @@ scoreboard players set #minutes timer 0
 scoreboard players set #hours timer 0
 scoreboard players set @a deaths 0
 scoreboard players set #startline phase 1
+scoreboard players reset @a kills
 
 # Reset Tags
 tag @a remove president
