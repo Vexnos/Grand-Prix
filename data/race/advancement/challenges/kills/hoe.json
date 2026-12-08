@@ -1,0 +1,48 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond_hoe"
+        },
+        "title": {
+            "text": "Was that really necessary?",
+            "type": "text"
+        },
+        "description": {
+            "text": "Kill a player using a hoe",
+            "type": "text"
+        },
+        "frame": "challenge",
+        "announce_to_chat": true,
+        "hidden": true,
+        "show_toast": true
+    },
+    "parent": "race:challenges/kills/first_kill",
+    "criteria": {
+        "killed_player_with_hoe": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_type": "minecraft:player"
+                    }
+                },
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "equipment": {
+                            "mainhand": {
+                                "items": "#minecraft:hoes"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 100
+    }
+}
