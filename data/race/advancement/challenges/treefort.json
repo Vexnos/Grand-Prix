@@ -5,12 +5,10 @@
         },
         "title": {
             "text": "Time to Put an End to this Nuisance",
-            "color": "red",
             "type": "text"
         },
         "description": {
             "text": "Set fire to Niika's tree fort",
-            "color": "red",
             "type": "text"
         },
         "frame": "challenge",
