@@ -20,7 +20,7 @@
             "color": "#01f4e3"
         },
         "background": "minecraft:block/ice",
-        "frame": "goal",
+        "frame": "task",
         "show_toast": false,
         "announce_to_chat": false
     },
