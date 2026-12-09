@@ -28,6 +28,14 @@ def clear_folder(path):
         pass
     os.makedirs(path)
 
+def get_frame(checkpoint, nxt):
+    if nxt is None:
+        return "goal"
+    elif checkpoint["dimension"] != "overworld":
+        return "challenge"
+    else:
+        return "task"
+
 # Compile Advancements
 def compile_advancements(course):
     clear_folder(ADVANCEMENTS_PATH) # Delete old advancements
@@ -47,7 +55,7 @@ def compile_advancements(course):
                     "type": "text",
                     "color": "#FFFF55"
                 },
-                "frame": "goal",
+                "frame": get_frame(checkpoint, nxt),
                 "show_toast": True,
                 "announce_to_chat": True,
                 "hidden": False
