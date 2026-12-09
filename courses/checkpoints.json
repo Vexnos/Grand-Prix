@@ -9,7 +9,7 @@
     {
         "id": "gale_point",
         "name": "Gale Point",
-        "description": "Finish the Race!",
+        "description": "Reach the Top of the World",
         "lodestone": [-16, 76, -4704],
         "advancement_icon": "gold_block"
     },
