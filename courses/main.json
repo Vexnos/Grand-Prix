@@ -51,7 +51,7 @@
                 "give @a bow",
                 "give @a arrow 32",
                 "give @a bread 16",
-                "give @a lava_bucket"
+                "give @a flint_and_steel"
             ]
         },
         {
@@ -73,7 +73,10 @@
             "id": "fort_zuka"
         },
         {
-            "id": "mt_tempus_necrobase"
+            "id": "mt_tempus_necrobase",
+            "items": [
+                "give @a lava_bucket"
+            ]
         },
         {
             "id": "redstone_academy_reactor"
