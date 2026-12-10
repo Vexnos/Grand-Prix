@@ -1,0 +1,34 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:skeleton_skull"
+        },
+        "title": {
+            "text": "Four Skeletons on the Path bro",
+            "type": "text"
+        },
+        "description": {
+            "text": "Get shot by a Skeleton",
+            "type": "text"
+        },
+        "frame": "task",
+        "announce_to_chat": true,
+        "hidden": true,
+        "show_toast": true
+    },
+    "parent": "race:root",
+    "criteria": {
+        "die_to_skeleton": {
+            "trigger": "minecraft:entity_killed_player",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_type": "minecraft:skeleton"
+                    }
+                }
+            }
+        }
+    }
+}
