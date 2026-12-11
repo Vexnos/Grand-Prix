@@ -426,6 +426,10 @@
         "checkpoints": ["ansdale"],
         "has_fire": false
     },
+    "karthen_mines": {
+        "checkpoints": ["karthen_mines"],
+        "has_fire": false
+    },
     "markar" : {
         "checkpoints": ["markar"],
         "has_fire": false

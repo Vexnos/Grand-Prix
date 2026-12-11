@@ -1077,6 +1077,13 @@
         "advancement_icon": "magma_block"
     },
     {
+        "id": "karthen_mines",
+        "name": "K'arthen Mines",
+        "description": "Reach the K'arthen Mines",
+        "lodestone": [544, 117, 2540],
+        "advancement_icon": "cracked_stone_bricks"
+    },
+    {
         "id": "phaethon",
         "name": "Phaethon",
         "description": "Start a war",
