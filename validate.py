@@ -8,12 +8,14 @@ with open("courses/destinations.json") as file:
 
 for item in data.values():
   for checkpoint in item["checkpoints"]:
-    assert checkpoint in checkpoints, checkpoint
-    assert checkpoint not in seen
+    assert checkpoint in checkpoints, f"{checkpoint} does not exist"
+    assert checkpoint not in seen, f"{checkpoint} is in multiple destinations"
     seen.add(checkpoint)
+
+missing_checkpoints = []
 
 for checkpoint in checkpoints:
   if checkpoint not in seen:
-    print(checkpoint)
+    missing_checkpoints.append(checkpoint)
 
-assert len(seen) == len(checkpoints)
+assert len(seen) == len(checkpoints), ", ".join(missing_checkpoints) + " have no matching destination"
