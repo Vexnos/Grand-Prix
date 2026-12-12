@@ -51,7 +51,13 @@
                             "enchantment": "minecraft:looting"
                         }
                     ],
-                    "name": "minecraft:ender_pearl"
+                    "name": "minecraft:ender_pearl",
+                    "condition": {
+                        "type": "minecraft:location_check",
+                        "predicate": {
+                            "dimension": "minecraft:overworld"
+                        }
+                    }
                 }
             ],
             "rolls": 1
