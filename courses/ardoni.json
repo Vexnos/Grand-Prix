@@ -74,7 +74,6 @@
                 "give @a iron_leggings",
                 "give @a iron_boots",
                 "give @a diamond_sword",
-                "give @a bow[enchantments={power:3,flame:1}]",
                 "give @a arrow 32",
                 "give @a potion[potion_contents=\"minecraft:strong_strength\",max_stack_size=16]"
             ]
@@ -94,11 +93,12 @@
         {
             "id": "nestoria_shrine",
             "items": [
-                "give @a iron_helmet[enchantments={protection:2}]",
+                "give @a iron_helmet[enchantments={protection:2,aqua_affinity:1,respiration:3}]",
                 "give @a iron_chestplate[enchantments={protection:2}]",
-                "give @a iron_leggings[enchantments={protection:2}]",
-                "give @a iron_boots[enchantments={protection:2}]",
+                "give @a iron_leggings[enchantments={protection:2,swift_sneak:3}]",
+                "give @a iron_boots[enchantments={protection:2,depth_strider:3,soul_speed:3}]",
                 "give @a diamond_sword[enchantments={sharpness:3}]",
+                "give @a bow[enchantments={power:3,flame:1}]",
                 "give @a golden_apple",
                 "give @a obsidian 32",
                 "give @a end_crystal 16"
