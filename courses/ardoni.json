@@ -76,7 +76,7 @@
                 "give @a diamond_sword",
                 "give @a bow[enchantments={power:3,flame:1}]",
                 "give @a arrow 32",
-                "give @a potion[potion_contents={\"minecraft:strong_strength\"},max_stack_size=16]"
+                "give @a potion[potion_contents=\"minecraft:strong_strength\",max_stack_size=16]"
             ]
         },
         {
