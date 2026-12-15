@@ -64,6 +64,56 @@
         ]
     },
     {
+        "id": "hailstone_mine",
+        "name": "Hailstone",
+        "description": "Reach the Hailstone Mine",
+        "lodestone": [-591, 94, -3910],
+        "advancement_icon": "light_blue_banner",
+        "banner_patterns": [
+            {
+                "color": "blue",
+                "pattern": "gradient"
+            },
+            {
+                "color": "white",
+                "pattern": "triangles_bottom"
+            },
+            {
+                "color": "light_blue",
+                "pattern": "triangles_top"
+            },
+            {
+                "color": "white",
+                "pattern": "flower"
+            }
+        ]
+    },
+    {
+        "id": "hailstone_harbour",
+        "name": "Hailstone",
+        "description": "Reach Hailstone's Harbour",
+        "lodestone": [-596, 79, -4119],
+        "advancement_icon": "light_blue_banner",
+        "banner_patterns": [
+            {
+                "color": "blue",
+                "pattern": "gradient"
+            },
+            {
+                "color": "white",
+                "pattern": "triangles_bottom"
+            },
+            {
+                "color": "light_blue",
+                "pattern": "triangles_top"
+            },
+            {
+                "color": "white",
+                "pattern": "flower"
+            }
+        ]
+    },
+    {
         "id": "walls_of_time_back",
         "name": "Walls of Time",
         "description": "Peruse the Walls of Time",

@@ -2,7 +2,9 @@
     "hailstone" : {
         "checkpoints": [
             "hailstone_beacon",
-            "hailstone_keep"
+            "hailstone_keep",
+            "hailstone_mine",
+            "hailstone_harbour"
         ],
         "has_fire": false
     },
