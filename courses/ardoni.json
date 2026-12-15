@@ -3,7 +3,7 @@
     "start_description": "Ataraxia",
     "start_coordinates": [158, 139, -690],
     "worldborder_center": [158, -690],
-    "worldborder_size": 20,
+    "worldborder_size": 15,
     "initial_items": [
         "give @a bundle",
         "give @a oak_log 8"
@@ -34,7 +34,7 @@
                 "give @a shield",
                 "give @a bucket",
                 "give @a flint_and_steel",
-                "give @a oak_log 24"
+                "give @a oak_log 12"
             ]
         },
         {
@@ -88,7 +88,6 @@
         {
             "id": "ardoni_cemetery",
             "items": [
-                "give @a totem_of_undying",
                 "give @a wind_charge 32"
             ]
         },
