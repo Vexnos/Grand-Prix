@@ -412,7 +412,7 @@
     {
         "id": "koa_base",
         "name": "Knights of Ardonia Base",
-        "description": "Defeat the Nether",
+        "description": "Reach the Knights of Ardonia Base",
         "lodestone": [-207, 73, -1006],
         "advancement_icon": "iron_sword",
         "custom_model_data": 11
