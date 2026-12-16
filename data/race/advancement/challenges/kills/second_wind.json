@@ -32,9 +32,7 @@
                     "type": "minecraft:entity_scores",
                     "entity": "this",
                     "scores": {
-                        "health": {
-                            "max": 1
-                        }
+                        "health": 1
                     }
                 }
             }
