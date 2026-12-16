@@ -1,14 +1,14 @@
 {
     name: "Island to Island",
-    start_description: "Kawaiin Islands",
+    start_description: "Kawaiin Islands", // Haha this is gonna be funny
     start_coordinates: [-4573, 101, 376],
     worldborder_center: [-4573, 376],
     worldborder_size: 20,
     initial_items: [
         "give @a bundle",
-        "item replace entity @a armor.feet with leather_boots[enchantments={depth_strider:3}]",
+        "item replace entity @a armor.feet with leather_boots[enchantments={depth_strider:3}]", // So it doesn't take a year to get to mahoa docks
         "give @a cooked_rabbit 20",
-        "give @a wooden_hoe",
+        "give @a wooden_hoe", // Encourage shenanigans
         "give @a jungle_log 8",
     ],
     checkpoints: [
@@ -21,7 +21,7 @@
                 "item replace entity @a armor.head with leather_helmet",
                 "item replace entity @a armor.chest with leather_chestplate",
                 "item replace entity @a armor.legs with leather_leggings",
-                "item replace entity @a armor.feet with leather_boots",
+                "item replace entity @a armor.feet with leather_boots", // Goodbye depth strider (unless a player takes their boots off)
             ],
         },
         {
@@ -122,7 +122,7 @@
             items: [
                 "give @a pumpkin_pie 8",
                 "give @a obsidian 32",
-                "give @a end_crystal 16",
+                "give @a end_crystal 16", // Maximum chaos ensues
                 "give @a diamond_sword[enchantments={sharpness:5,smite:5,looting:3,fire_aspect:2,sweeping_edge:3}]",
                 "give @a diamond_axe[enchantments={sharpness:3,smite:3,efficiency:5}]",
                 "give @a diamond_pickaxe[enchantments={efficiency:5,fortune:3}]",
