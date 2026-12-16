@@ -7,6 +7,7 @@ Authors: Vexnos, Mathmagician8191
 -----------------------------------------------
 '''
 #-------Libraries-------
+import json
 import json5
 import os
 import shutil
@@ -84,8 +85,8 @@ def compile_advancements(course):
             advancement["display"]["icon"]["components"] = {
                 "minecraft:banner_patterns": checkpoint["banner_patterns"]
             }
-        with open(f"{ADVANCEMENTS_PATH}{checkpoint['id']}.json5", "w") as file:
-            json5.dump(advancement, file, indent=4)
+        with open(f"{ADVANCEMENTS_PATH}{checkpoint['id']}.json", "w") as file:
+            json.dump(advancement, file, indent=4)
 
 def compile_checkpoints(course):
     # Compile checkpoints.mcfunction
