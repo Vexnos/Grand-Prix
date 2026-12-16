@@ -1,6 +1,7 @@
 import json
 import random
 import requests
+from pathlib import Path
 from math import sqrt
 
 def get_distance(location, new_location):
@@ -64,21 +65,16 @@ def get_checkpoint_locations(course):
 
 # Import course from json
 def import_course():
-    preset_courses = {
-        "main": "courses/main.json",
-        "legacy": "courses/main_legacy.json",
-        "original": "courses/original.json",
-        "main_random": "courses/main_randomized.json",
-        "reverse": "courses/reverse.json",
-        "crownpeak": "courses/crownpeak.json",
-        "hoa": "courses/hoa.json",
-        "equator": "courses/equator_to_pole.json",
-        "all_capitals": "courses/all_capitals.json",
-        "ardoni": "courses/ardoni.json"
-    }
+    # Read courses directory and automatically populate presets from what's in the directory
+    course_dir = Path('./courses/')
+    preset_courses = [f.name.replace('.json', '') for f in course_dir.iterdir() if f.is_file()]
+    preset_courses.remove('destinations')
+    preset_courses.remove('checkpoints')
     presets = ", ".join(preset_courses)
+
+    # Input Choice
     message = f"Please input the path to your course here (or select a preset: {presets}): "
-    path = input(message).lower()
+    path = f'{input(message).lower()}.json'
     # Check the user hasn't entered nothing
     if len(path) == 0:
         print("You have not specificed a path, quitting...")
