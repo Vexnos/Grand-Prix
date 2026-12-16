@@ -72,7 +72,7 @@
                 "give @a golden_apple",
                 "give @a splash_potion[potion_contents={potion:\"minecraft:strong_healing\"},max_stack_size=16] 8",
                 "give @a splash_potion[potion_contents={potion:\"minecraft:strong_harming\"},max_stack_size=16] 8",
-                "give @a potion[potion_contents={potion:\"minecraft:strong_speed\"},max_stack_size=8] 2",
+                "give @a potion[potion_contents={potion:\"minecraft:strong_swiftness\"},max_stack_size=8] 2",
                 "give @a potion[potion_contents={potion:\"minecraft:strong_strength\"},max_stack_size=8] 2",
                 "give @a potion[potion_contents={potion:\"minecraft:strong_poison\"},max_stack_size=16] 1",
                 "give @a potion[potion_contents={potion:\"minecraft:invisibility\"},max_stack_size=8] 1",
