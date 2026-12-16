@@ -1,63 +1,63 @@
 {
-    "name": "Thalleous Mt Velgrin Journey",
-    "start_description": "Walls of Time",
-    "start_coordinates": [-404, 122, -4243],
-    "worldborder_center": [-404, -4243],
-    "worldborder_size": 14,
-    "initial_items": [
+    name: "Thalleous Mt Velgrin Journey",
+    start_description: "Walls of Time",
+    start_coordinates: [-404, 122, -4243],
+    worldborder_center: [-404, -4243],
+    worldborder_size: 14,
+    initial_items: [
         "give @a bundle",
-        "give @a baked_potato 16"
+        "give @a baked_potato 16",
     ],
-    "checkpoints": [
+    checkpoints: [
         {
-            "id": "northwind_pass",
-            "items": [
+            id: "northwind_pass",
+            items: [
                 "give @a oak_log 8",
                 "give @a stone_sword",
                 "give @a stone_pickaxe",
                 "item replace entity @a armor.chest with leather_chestplate",
                 "item replace entity @a armor.feet with leather_boots",
-                "give @a water_bucket"
-            ]
+                "give @a water_bucket",
+            ],
         },
         {
-            "id": "sendaria_communal_area",
-            "items": [
+            id: "sendaria_communal_area",
+            items: [
                 "give @a stone_axe",
                 "give @a shield",
                 "item replace entity @a armor.head with leather_helmet",
-                "item replace entity @a armor.legs with leather_leggings"
-            ]
+                "item replace entity @a armor.legs with leather_leggings",
+            ],
         },
         {
-            "id": "badlands",
-            "items": [
+            id: "badlands",
+            items: [
                 "item replace entity @a armor.head with chainmail_helmet",
                 "item replace entity @a armor.chest with chainmail_chestplate",
                 "item replace entity @a armor.legs with chainmail_leggings",
-                "item replace entity @a armor.feet with chainmail_boots"
-            ]
+                "item replace entity @a armor.feet with chainmail_boots",
+            ],
         },
         {
-            "id": "conchord_forestry",
-            "items": [
+            id: "conchord_forestry",
+            items: [
                 "give @a melon_slice 36",
                 "give @a iron_sword",
                 "give @a iron_axe",
                 "give @a bow",
                 "give @a arrow 32",
-                "give @a oak_log 12"
-            ]
+                "give @a oak_log 12",
+            ],
         },
         {
-            "id": "oakendale_beacon"
+            id: "oakendale_beacon",
         },
         {
-            "id": "twin_pass"
+            id: "twin_pass",
         },
         {
-            "id": "vault",
-            "items": [
+            id: "vault",
+            items: [
                 "item replace entity @a armor.head with iron_helmet[enchantments={protection:2,aqua_affinity:1}]",
                 "item replace entity @a armor.chestplate with iron_chestplate[enchantments={protection:2}]",
                 "item replace entity @a armor.legs with iron_leggings[enchantments={protection:2,swift_sneak:3}]",
@@ -65,19 +65,19 @@
                 "give @a diamond_sword",
                 "give @a bow[enchantments={power:3,flame:1}]",
                 "give @a arrow 32",
-                "give @a golden_apple"
-            ]
+                "give @a golden_apple",
+            ],
         },
         {
-            "id": "heart_of_ardonia_beacon",
-            "items": [
+            id: "heart_of_ardonia_beacon",
+            items: [
                 "give @a cooked_beef 7",
                 "give @a obsidian 32",
-                "give @a end_crystal 6"
-            ]
+                "give @a end_crystal 6",
+            ],
         },
         {
-            "id": "mt_velgrin_portal"
-        }
-    ]
+            id: "mt_velgrin_portal",
+        },
+    ],
 }

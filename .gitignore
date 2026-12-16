@@ -11,7 +11,7 @@
 __pycache__
 
 # Each person should create their own players.json
-players.json
+players.json5
 
 # Features currently in testing
 /data/race/function/abilities/*

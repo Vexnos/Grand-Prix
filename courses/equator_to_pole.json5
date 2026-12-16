@@ -1,102 +1,102 @@
 {
-    "name": "Equator to Pole",
-    "start_description": "Meridian",
-    "start_coordinates": [61, 85, 4607],
-    "worldborder_center": [61, 4606],
-    "worldborder_size": 29,
-    "initial_items": [
-        "give @a pumpkin_pie 8"
+    name: "Equator to Pole",
+    start_description: "Meridian",
+    start_coordinates: [61, 85, 4607],
+    worldborder_center: [61, 4606],
+    worldborder_size: 29,
+    initial_items: [
+        "give @a pumpkin_pie 8",
     ],
-    "checkpoints": [
+    checkpoints: [
         {
-            "id": "aridia_cliffs",
-            "items": [
+            id: "aridia_cliffs",
+            items: [
                 "give @a stone_sword",
-                "item replace entity @a armor.head with leather_helmet"
-            ]
+                "item replace entity @a armor.head with leather_helmet",
+            ],
         },
         {
-            "id": "cydonia_mines",
-            "items": [
+            id: "cydonia_mines",
+            items: [
                 "item replace entity @a armor.legs with leather_leggings",
                 "give @a stone_axe",
                 "give @a stone_pickaxe",
-                "give @a bucket"
-            ]
+                "give @a bucket",
+            ],
         },
         {
-            "id": "phaethon"
+            id: "phaethon",
         },
         {
-            "id": "tartarus_throne",
-            "items": [
+            id: "tartarus_throne",
+            items: [
                 "give @a cooked_mutton 9",
                 "item replace entity @a armor.chest with leather_chestplate",
-                "item replace entity @a armor.feet with leather_boots"
-            ]
+                "item replace entity @a armor.feet with leather_boots",
+            ],
         },
         {
-            "id": "bhengorn_meeting_room"
+            id: "bhengorn_meeting_room",
         },
         {
-            "id": "incatasia"
+            id: "incatasia",
         },
         {
-            "id": "crown_peak_beacon",
-            "items": [
+            id: "crown_peak_beacon",
+            items: [
                 "item replace entity @a armor.head with iron_helmet",
                 "item replace entity @a armor.chest with iron_chestplate",
                 "item replace entity @a armor.legs with iron_leggings",
                 "item replace entity @a armor.feet with iron_boots",
-                "give @a iron_sword"
-            ]
+                "give @a iron_sword",
+            ],
         },
         {
-            "id": "the_end",
-            "items": [
-                "give @a ender_pearl 3"
-            ]
+            id: "the_end",
+            items: [
+                "give @a ender_pearl 3",
+            ],
         },
         {
-            "id": "vault",
-            "items": [
-                "give @a baked_potato 12"
-            ]
+            id: "vault",
+            items: [
+                "give @a baked_potato 12",
+            ],
         },
         {
-            "id": "twin_pass",
-            "items": [
+            id: "twin_pass",
+            items: [
                 "give @a iron_pickaxe",
                 "give @a iron_axe",
                 "give @a bow",
                 "give @a arrow 32",
-                "give @a shield[banner_patterns=[{color:\"green\",pattern:\"minecraft:stripe_downright\"},{color:\"brown\",pattern:\"minecraft:triangle_top\"},{color:\"brown\",pattern:\"minecraft:triangle_bottom\"},{color:\"white\",pattern:\"minecraft:cross\"}],base_color=\"green\"]"
-            ]
+                "give @a shield[banner_patterns=[{color:\"green\",pattern:\"minecraft:stripe_downright\"},{color:\"brown\",pattern:\"minecraft:triangle_top\"},{color:\"brown\",pattern:\"minecraft:triangle_bottom\"},{color:\"white\",pattern:\"minecraft:cross\"}],base_color=\"green\"]",
+            ],
         },
         {
-            "id": "conchord_forestry",
-            "items": [
-                "give @a oak_log 16"
-            ]
+            id: "conchord_forestry",
+            items: [
+                "give @a oak_log 16",
+            ],
         },
         {
-            "id": "sendaria_osivian_house",
-            "items": [
-                "give @a cooked_rabbit 9"
-            ]
+            id: "sendaria_osivian_house",
+            items: [
+                "give @a cooked_rabbit 9",
+            ],
         },
         {
-            "id": "kaltaria_village"
+            id: "kaltaria_village",
         },
         {
-            "id": "ardoni_arena_alternate",
-            "items": [
-                "give @a glow_berries[consumable={on_consume_effects:[{type:\"minecraft:apply_effects\",effects:[{id:\"minecraft:glowing\",amplifier:0,duration:100}]}]}] 64"
-            ]
+            id: "ardoni_arena_alternate",
+            items: [
+                "give @a glow_berries[consumable={on_consume_effects:[{type:\"minecraft:apply_effects\",effects:[{id:\"minecraft:glowing\",amplifier:0,duration:100}]}]}] 64",
+            ],
         },
         {
-            "id": "hailstone_keep",
-            "items": [
+            id: "hailstone_keep",
+            items: [
                 "item replace entity @a armor.head with iron_helmet[enchantments={protection:2}]",
                 "item replace entity @a armor.chest with iron_chestplate[enchantments={protection:2}]",
                 "item replace entity @a armor.legs with iron_leggings[enchantments={protection:2}]",
@@ -104,33 +104,33 @@
                 "give @a diamond_sword",
                 "give @a iron_pickaxe[enchantments={efficiency:3}]",
                 "give @a iron_axe[enchantments={efficiency:3}]",
-                "give @a potion[potion_contents={potion:\"minecraft:long_swiftness\"}]"
-            ]
+                "give @a potion[potion_contents={potion:\"minecraft:long_swiftness\"}]",
+            ],
         },
         {
-            "id": "walls_of_time_undercroft"
+            id: "walls_of_time_undercroft",
         },
         {
-            "id": "camp_salmore",
-            "items": [
+            id: "camp_salmore",
+            items: [
                 "give @a cooked_mutton 7",
-                "give @a potion[potion_contents={potion:\"minecraft:strength\"}]"
-            ]
+                "give @a potion[potion_contents={potion:\"minecraft:strength\"}]",
+            ],
         },
         {
-            "id": "solkad_north_church"
+            id: "solkad_north_church",
         },
         {
-            "id": "derna",
-            "items": [
+            id: "derna",
+            items: [
                 "give @a cooked_chicken 9",
                 "give @a splash_potion[potion_contents={potion:\"strong_harming\"}] 2",
-                "give @a splash_potion[potion_contents={potion:\"strong_healing\"}] 2"
-            ]
+                "give @a splash_potion[potion_contents={potion:\"strong_healing\"}] 2",
+            ],
         },
         {
-            "id": "hyperia_parliament",
-            "items": [
+            id: "hyperia_parliament",
+            items: [
                 "item replace entity @a armor.head with diamond_helmet[enchantments={protection:2,respiration:3,aqua_affinity:1}]",
                 "item replace entity @a armor.chest with diamond_chestplate[enchantments={protection:2}]",
                 "item replace entity @a armor.legs with diamond_leggings[enchantments={protection:2,swift_sneak:3}]",
@@ -146,32 +146,32 @@
                 "give @a end_crystal 16",
                 "give @a wind_charge 32",
                 "give @a spectral_arrow 32",
-                "give @a potion[potion_contents={potion:\"minecraft:long_swiftness\"}]"
-            ]
+                "give @a potion[potion_contents={potion:\"minecraft:long_swiftness\"}]",
+            ],
         },
         {
-            "id": "pinkolson_farm",
-            "items": [
-                "give @a carrot 16"
-            ]
+            id: "pinkolson_farm",
+            items: [
+                "give @a carrot 16",
+            ],
         },
         {
-            "id": "mt_velgrin_portal"
+            id: "mt_velgrin_portal",
         },
         {
-            "id": "camp_enher"
+            id: "camp_enher",
         },
         {
-            "id": "mt_kaelos_council",
-            "items": [
-                "give @a cooked_salmon 9"
-            ]
+            id: "mt_kaelos_council",
+            items: [
+                "give @a cooked_salmon 9",
+            ],
         },
         {
-            "id": "kaeru"
+            id: "kaeru",
         },
         {
-            "id": "meridian_beacon"
-        }
-    ]
+            id: "meridian_beacon",
+        },
+    ],
 }

@@ -1,4 +1,4 @@
-import json
+import json5
 import random
 import requests
 from pathlib import Path
@@ -65,11 +65,11 @@ def get_checkpoint_locations(course):
     checkpoint_locations += [get_data(checkpoint["id"]) for checkpoint in course["checkpoints"]]
     return checkpoint_locations
 
-# Import course from json
+# Import course from json5
 def import_course():
     # Read courses directory and automatically populate presets from what's in the directory
     course_dir = Path('./courses/')
-    preset_courses = [f.name.replace('.json', '') for f in course_dir.iterdir() if f.is_file()]
+    preset_courses = [f.name.replace('.json5', '') for f in course_dir.iterdir() if f.is_file()]
     preset_courses.remove('destinations')
     preset_courses.remove('checkpoints')
     preset_courses.sort()
@@ -84,11 +84,11 @@ def import_course():
             print(f"{path} is invalid")
         path = input(message)
 
-    path = f'./courses/{path}.json'
+    path = f'./courses/{path}.json5'
     with open(path, "r") as file:
-        course = json.load(file)
-    with open("courses/destinations.json") as file:
-        destinations = json.load(file)
+        course = json5.load(file)
+    with open("courses/destinations.json5") as file:
+        destinations = json5.load(file)
     for checkpoint in course["checkpoints"]:
         if "type" in checkpoint and checkpoint["type"] == "random":
             checkpoint_options = destinations[checkpoint["id"]]["checkpoints"]
@@ -127,7 +127,7 @@ def get_uuid(profile):
 
     # Check for valid uuid retrieval and return if successful
     if uuid.status_code == 200:
-        player_data = uuid.json()
+        player_data = uuid.json5()
         return player_data['id']
     else:
         print(f"Could not find user {profile}. Status code: {uuid.status_code}")
@@ -151,8 +151,8 @@ PORTALS = {
 
 COST_PER_M = 0.042
 
-with open("courses/checkpoints.json") as file:
-    checkpoint_data = json.load(file)
+with open("courses/checkpoints.json5") as file:
+    checkpoint_data = json5.load(file)
 
 checkpoints = {}
 for checkpoint in checkpoint_data:

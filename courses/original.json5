@@ -1,132 +1,132 @@
 {
-    "name": "The First Grand Prix Course",
-    "start_description": "First Ardoni Shrine",
-    "start_coordinates": [-302, 119, -4283],
-    "worldborder_center": [-283, -4264],
-    "worldborder_size": 100,
-    "initial_items": [
-        "give @a cooked_cod 12"
+    name: "The First Grand Prix Course",
+    start_description: "First Ardoni Shrine",
+    start_coordinates: [-302, 119, -4283],
+    worldborder_center: [-283, -4264],
+    worldborder_size: 100,
+    initial_items: [
+        "give @a cooked_cod 12",
     ],
-    "checkpoints": [
+    checkpoints: [
         {
-            "id": "hailstone_beacon",
-            "items": [
+            id: "hailstone_beacon",
+            items: [
                 "item replace entity @a armor.feet with leather_boots",
-                "give @a bucket"
-            ]
+                "give @a bucket",
+            ],
         },
         {
-            "id": "northwind_ice_spikes",
-            "items": [
-                "item replace entity @a armor.head with leather_helmet"
-            ]
+            id: "northwind_ice_spikes",
+            items: [
+                "item replace entity @a armor.head with leather_helmet",
+            ],
         },
         {
-            "id": "northwind_cave",
-            "items": [
+            id: "northwind_cave",
+            items: [
                 "give @a stone_sword",
                 "give @a stone_axe",
-                "give @a stone_pickaxe"
-            ]
+                "give @a stone_pickaxe",
+            ],
         },
         {
-            "id": "northwind_pass",
-            "items": [
+            id: "northwind_pass",
+            items: [
                 "item replace entity @a armor.chest with leather_chestplate",
                 "item replace entity @a armor.legs with leather_leggings",
-                "give @a beetroot 45"
-            ]
+                "give @a beetroot 45",
+            ],
         },
         {
-            "id": "kaltaria_village"
+            id: "kaltaria_village",
         },
         {
-            "id": "mendoria_shrine",
-            "items": [
+            id: "mendoria_shrine",
+            items: [
                 "give @a apple 21",
                 "item replace entity @a armor.head with copper_helmet",
                 "item replace entity @a armor.chest with copper_chestplate",
                 "item replace entity @a armor.legs with copper_leggings",
-                "item replace entity @a armor.feet with copper_boots"
-            ]
+                "item replace entity @a armor.feet with copper_boots",
+            ],
         },
         {
-            "id": "sendaria_osivian_house"
+            id: "sendaria_osivian_house",
         },
         {
-            "id": "conchord_forestry"
+            id: "conchord_forestry",
         },
         {
-            "id": "oakendale_beacon",
-            "items": [
+            id: "oakendale_beacon",
+            items: [
                 "give @a pumpkin_pie 10",
                 "item replace entity @a armor.head with iron_helmet",
                 "item replace entity @a armor.legs with iron_leggings",
                 "give @a iron_sword",
                 "give @a bow",
                 "give @a arrow 32",
-                "give @a lava_bucket"
-            ]
+                "give @a lava_bucket",
+            ],
         },
         {
-            "id": "underwood"
+            id: "underwood",
         },
         {
-            "id": "leewa_well"
+            id: "leewa_well",
         },
         {
-            "id": "fronchester"
+            id: "fronchester",
         },
         {
-            "id": "felora_beacon",
-            "items": [
+            id: "felora_beacon",
+            items: [
                 "item replace entity @a armor.chest with iron_chestplate",
                 "item replace entity @a armor.feet with iron_boots",
                 "give @a iron_axe",
                 "give @a iron_pickaxe",
-                "give @a shield[banner_patterns=[{color:\"green\",pattern:\"minecraft:triangle_top\"},{color:\"green\",pattern:\"minecraft:stripe_center\"},{color:\"lime\",pattern:\"minecraft:flower\"},{color:\"black\",pattern:\"minecraft:rhombus\"},{color:\"lime\",pattern:\"minecraft:circle\"}],base_color=\"black\"]"
-            ]
+                "give @a shield[banner_patterns=[{color:\"green\",pattern:\"minecraft:triangle_top\"},{color:\"green\",pattern:\"minecraft:stripe_center\"},{color:\"lime\",pattern:\"minecraft:flower\"},{color:\"black\",pattern:\"minecraft:rhombus\"},{color:\"lime\",pattern:\"minecraft:circle\"}],base_color=\"black\"]",
+            ],
         },
         {
-            "id": "fort_zuka",
-            "items": [
+            id: "fort_zuka",
+            items: [
                 "give @a mushroom_stew[max_stack_size=16] 15",
-                "give @a arrow 16"
-            ]
+                "give @a arrow 16",
+            ],
         },
         {
-            "id": "riverstead_bell"
+            id: "riverstead_bell",
         },
         {
-            "id": "aerilon"
+            id: "aerilon",
         },
         {
-            "id": "hamburville"
+            id: "hamburville",
         },
         {
-            "id": "crown_peak_beacon",
-            "items": [
+            id: "crown_peak_beacon",
+            items: [
                 "give @a golden_carrot 9",
                 "item replace entity @a armor.head with iron_helmet[enchantments={protection:2}]",
                 "item replace entity @a armor.chest with iron_chestplate[enchantments={protection:2}]",
                 "item replace entity @a armor.legs with iron_leggings[enchantments={protection:2}]",
                 "item replace entity @a armor.feet with iron_boots[enchantments={protection:2}]",
                 "give @a diamond_sword",
-                "give @a shield[banner_patterns=[{color:\"light_gray\",pattern:\"minecraft:bricks\"},{color:\"purple\",pattern:\"minecraft:triangle_top\"},{color:\"gray\",pattern:\"minecraft:border\"},{color:\"white\",pattern:\"minecraft:straight_cross\"},{color:\"gray\",pattern:\"minecraft:rhombus\"},{color:\"white\",pattern:\"minecraft:circle\"}],base_color=\"gray\"]"
-            ]
+                "give @a shield[banner_patterns=[{color:\"light_gray\",pattern:\"minecraft:bricks\"},{color:\"purple\",pattern:\"minecraft:triangle_top\"},{color:\"gray\",pattern:\"minecraft:border\"},{color:\"white\",pattern:\"minecraft:straight_cross\"},{color:\"gray\",pattern:\"minecraft:rhombus\"},{color:\"white\",pattern:\"minecraft:circle\"}],base_color=\"gray\"]",
+            ],
         },
         {
-            "id": "tartarus_beacon",
-            "items": [
+            id: "tartarus_beacon",
+            items: [
                 "give @a diamond_axe",
                 "give @a diamond_pickaxe",
                 "give @a potion[potion_contents={potion:\"minecraft:long_swiftness\"}]",
-                "give @a shield[banner_patterns=[{color:\"red\",pattern:\"minecraft:curly_border\"},{color:\"gray\",pattern:\"minecraft:circle\"},{color:\"black\",pattern:\"minecraft:triangle_top\"},{color:\"black\",pattern:\"minecraft:triangle_bottom\"},{color:\"gray\",pattern:\"minecraft:triangles_bottom\"},{color:\"gray\",pattern:\"minecraft:triangles_top\"},{color:\"gray\",pattern:\"minecraft:triangles_top\"},{color:\"gray\",pattern:\"minecraft:triangles_bottom\"},{color:\"gray\",pattern:\"minecraft:curly_border\"},{color:\"black\",pattern:\"minecraft:curly_border\"},{color:\"gray\",pattern:\"minecraft:rhombus\"},{color:\"black\",pattern:\"minecraft:rhombus\"},{color:\"gray\",pattern:\"minecraft:rhombus\"}],base_color=\"red\"]"
-            ]
+                "give @a shield[banner_patterns=[{color:\"red\",pattern:\"minecraft:curly_border\"},{color:\"gray\",pattern:\"minecraft:circle\"},{color:\"black\",pattern:\"minecraft:triangle_top\"},{color:\"black\",pattern:\"minecraft:triangle_bottom\"},{color:\"gray\",pattern:\"minecraft:triangles_bottom\"},{color:\"gray\",pattern:\"minecraft:triangles_top\"},{color:\"gray\",pattern:\"minecraft:triangles_top\"},{color:\"gray\",pattern:\"minecraft:triangles_bottom\"},{color:\"gray\",pattern:\"minecraft:curly_border\"},{color:\"black\",pattern:\"minecraft:curly_border\"},{color:\"gray\",pattern:\"minecraft:rhombus\"},{color:\"black\",pattern:\"minecraft:rhombus\"},{color:\"gray\",pattern:\"minecraft:rhombus\"}],base_color=\"red\"]",
+            ],
         },
         {
-            "id": "meridian_beacon",
-            "items": [
+            id: "meridian_beacon",
+            items: [
                 "give @a cooked_salmon 9",
                 "item replace entity @a armor.head with diamond_helmet[enchantments={protection:2}]",
                 "item replace entity @a armor.chest with diamond_chestplate[enchantments={protection:2}]",
@@ -135,21 +135,21 @@
                 "give @a diamond_sword[enchantments={sharpness:3,fire_aspect:2,knockback:2}]",
                 "give @a bow[enchantments={power:3,flame:1}]",
                 "give @a diamond_axe[enchantments={sharpness:3}]",
-                "give @a shield[banner_patterns=[{color:\"gray\",pattern:\"minecraft:half_horizontal\"},{color:\"orange\",pattern:\"minecraft:stripe_middle\"},{color:\"orange\",pattern:\"minecraft:rhombus\"}],base_color=\"white\"]"
-            ]
+                "give @a shield[banner_patterns=[{color:\"gray\",pattern:\"minecraft:half_horizontal\"},{color:\"orange\",pattern:\"minecraft:stripe_middle\"},{color:\"orange\",pattern:\"minecraft:rhombus\"}],base_color=\"white\"]",
+            ],
         },
         {
-            "id": "amaria_legacy",
-            "items": [
+            id: "amaria_legacy",
+            items: [
                 "give @a cooked_cod 18",
                 "give @a splash_potion[potion_contents={potion:\"minecraft:strong_harming\"}] 2",
                 "give @a splash_potion[potion_contents={potion:\"minecraft:strong_healing\"}] 2",
-                "give @a potion[potion_contents={potion:\"minecraft:strong_strength\"}]"
-            ]
+                "give @a potion[potion_contents={potion:\"minecraft:strong_strength\"}]",
+            ],
         },
         {
-            "id": "hyperia_beacon",
-            "items": [
+            id: "hyperia_beacon",
+            items: [
                 "item replace entity @a armor.head with diamond_helmet[enchantments={protection:4,aqua_affinity:1,respiration:3}]",
                 "item replace entity @a armor.chest with diamond_chestplate[enchantments={protection:4}]",
                 "item replace entity @a armor.legs with diamond_leggings[enchantments={protection:4,swift_sneak:3}]",
@@ -162,26 +162,26 @@
                 "give @a obsidian 32",
                 "give @a end_crystal 16",
                 "give @a golden_apple 3",
-                "give @a potion[potion_contents={potion:\"minecraft:strong_swiftness\"}]"
-            ]
+                "give @a potion[potion_contents={potion:\"minecraft:strong_swiftness\"}]",
+            ],
         },
         {
-            "id": "havenshire_monument"
+            id: "havenshire_monument",
         },
         {
-            "id": "solkad_north_church"
+            id: "solkad_north_church",
         },
         {
-            "id": "nestoria_shrine",
-            "items": [
-                "give @a sweet_berries 59"
-            ]
+            id: "nestoria_shrine",
+            items: [
+                "give @a sweet_berries 59",
+            ],
         },
         {
-            "id": "silverwatch_inn"
+            id: "silverwatch_inn",
         },
         {
-            "id": "gale_point"
-        }
-    ]
+            id: "gale_point",
+        },
+    ],
 }

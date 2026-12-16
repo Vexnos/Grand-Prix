@@ -7,7 +7,7 @@ Authors: Vexnos, Mathmagician8191
 -----------------------------------------------
 '''
 #-------Libraries-------
-import json
+import json5
 import os
 import shutil
 from itertools import tee, islice, chain
@@ -84,8 +84,8 @@ def compile_advancements(course):
             advancement["display"]["icon"]["components"] = {
                 "minecraft:banner_patterns": checkpoint["banner_patterns"]
             }
-        with open(f"{ADVANCEMENTS_PATH}{checkpoint['id']}.json", "w") as file:
-            json.dump(advancement, file, indent=4)
+        with open(f"{ADVANCEMENTS_PATH}{checkpoint['id']}.json5", "w") as file:
+            json5.dump(advancement, file, indent=4)
 
 def compile_checkpoints(course):
     # Compile checkpoints.mcfunction
@@ -278,13 +278,13 @@ def compile_setup_function(course):
     with open("data/race/function/start/firstcompass.mcfunction", "w") as file:
         file.write("\n".join(result))
 
-def import_players(path="players.json"):
-    # Try to open players.json if it exists
+def import_players(path="players.json5"):
+    # Try to open players.json5 if it exists
     try:
         with open(path, "r") as file:
-            players = json.load(file)
-    except FileNotFoundError: # if players.json doesn't exist, give up
-        print("Error: players.json doesn't exist. Please create a players.json according to the README")
+            players = json5.load(file)
+    except FileNotFoundError: # if players.json5 doesn't exist, give up
+        print("Error: players.json5 doesn't exist. Please create a players.json5 according to the README")
         return
 
     dirty = False # False = no changes
@@ -298,7 +298,7 @@ def import_players(path="players.json"):
                 player["uuid"] = sections
         if dirty:
             with open(path, "w") as file:
-                json.dump(players, file, indent=4)
+                json5.dump(players, file, indent=4)
         return players
 
 def convert_hex_to_decimal(uuid):
@@ -338,7 +338,7 @@ if __name__ == "__main__":
     # Get player UUIDs
     players = import_players()
     
-    # Import course from json
+    # Import course from json5
     course = import_course()
     
     # Generate Course

@@ -1,108 +1,108 @@
 {
-    "name": "Island to Island",
-    "start_description": "Kawaiin Islands",
-    "start_coordinates": [-4573, 101, 376],
-    "worldborder_center": [-4573, 376],
-    "worldborder_size": 20,
-    "initial_items": [
+    name: "Island to Island",
+    start_description: "Kawaiin Islands",
+    start_coordinates: [-4573, 101, 376],
+    worldborder_center: [-4573, 376],
+    worldborder_size: 20,
+    initial_items: [
         "give @a bundle",
         "item replace entity @a armor.feet with leather_boots[enchantments={depth_strider:3}]",
         "give @a cooked_rabbit 20",
         "give @a wooden_hoe",
-        "give @a jungle_log 8"
+        "give @a jungle_log 8",
     ],
-    "checkpoints": [
+    checkpoints: [
         {
-            "id": "mahoa_docks",
-            "items": [
+            id: "mahoa_docks",
+            items: [
                 "give @a stone_sword",
                 "give @a stone_pickaxe",
                 "give @a water_bucket",
                 "item replace entity @a armor.head with leather_helmet",
                 "item replace entity @a armor.chest with leather_chestplate",
                 "item replace entity @a armor.legs with leather_leggings",
-                "item replace entity @a armor.feet with leather_boots"
-            ]
+                "item replace entity @a armor.feet with leather_boots",
+            ],
         },
         {
-            "id": "felora_parliament"
+            id: "felora_parliament",
         },
         {
-            "id": "looma_watchtower",
-            "items": [
+            id: "looma_watchtower",
+            items: [
                 "give @a stone_axe",
                 "give @a shield",
                 "item replace entity @a armor.chest with chainmail_chestplate",
                 "item replace entity @a armor.legs with chainmail_leggings",
-                "give @a jungle_log 8"
-            ]
+                "give @a jungle_log 8",
+            ],
         },
         {
-            "id": "fronchester",
-            "items": [
+            id: "fronchester",
+            items: [
                 "give @a iron_sword",
                 "give @a bow",
                 "give @a arrow 32",
                 "item replace entity @a armor.head with chainmail_helmet",
-                "item replace entity @a armor.feet with chainmail_boots"
-            ]
+                "item replace entity @a armor.feet with chainmail_boots",
+            ],
         },
         {
-            "id": "leewa_well"
+            id: "leewa_well",
         },
         {
-            "id": "etherea_tower",
-            "items": [
+            id: "etherea_tower",
+            items: [
                 "item replace entity @a armor.chest with iron_chestplate",
-                "item replace entity @a armor.feet with iron_boots"
-            ]
+                "item replace entity @a armor.feet with iron_boots",
+            ],
         },
         {
-            "id": "twin_pass",
-            "items": [
+            id: "twin_pass",
+            items: [
                 "give @a iron_axe",
                 "give @a iron_pickaxe",
                 "give @a iron_shovel",
-                "give @a cooked_beef 6"
-            ]
+                "give @a cooked_beef 6",
+            ],
         },
         {
-            "id": "redstone_academy_reactor",
-            "items": [
+            id: "redstone_academy_reactor",
+            items: [
                 "give @a golden_apple",
                 "give @a splash_potion[potion_contents={potion:\"minecraft:strong_healing\"},max_stack_size=16] 8",
                 "give @a splash_potion[potion_contents={potion:\"minecraft:strong_harming\"},max_stack_size=16] 8",
                 "give @a potion[potion_contents={potion:\"minecraft:strong_speed\"},max_stack_size=8] 2",
                 "give @a potion[potion_contents={potion:\"minecraft:strong_strength\"},max_stack_size=8] 2",
                 "give @a potion[potion_contents={potion:\"minecraft:strong_poison\"},max_stack_size=16] 1",
-                "give @a potion[potion_contents={potion:\"minecraft:invisibility\"},max_stack_size=8] 1"
-            ]
+                "give @a potion[potion_contents={potion:\"minecraft:invisibility\"},max_stack_size=8] 1",
+            ],
         },
         {
-            "id": "crown_peak_beacon",
-            "items": [
+            id: "crown_peak_beacon",
+            items: [
                 "give @a cooked_porkchop 6",
                 "item replace entity @a armor.head with iron_helmet",
                 "item replace entity @a armor.legs with iron_leggings",
-                "give @a arrow 32"
-            ]
+                "give @a arrow 32",
+            ],
         },
         {
-            "id": "the_end",
-            "items": [
-                "give @a ender_pearl 3"
-            ]
+            id: "the_end",
+            items: [
+                "give @a ender_pearl 3",
+            ],
         },
         {
-            "id": "heart_of_ardonia_beacon",
-            "items": [
+            id: "heart_of_ardonia_beacon",
+            items: [
                 "give @a wind_charge 16",
-                "give @a bow[enchantments={power:3,flame:1}]"
-            ]
+                "give @a bow[enchantments={power:3,flame:1}]",
+            ],
         },
         {
-            "id": "galleous_forge",
-            "items": [
+            id: "galleous_forge",
+            items: [
                 "give @a bread 12",
                 "give @a diamond_sword[enchantments={sharpness:3,smite:3,looting:3,fire_aspect:2,sweeping_edge:1}]",
                 "give @a iron_axe[enchantments={efficiency:3}]",
@@ -111,15 +111,15 @@
                 "item replace entity @a armor.chest with iron_chestplate[enchantments={fire_protection:2,protection:2}]",
                 "item replace entity @a armor.legs with iron_leggings[enchantments={fire_protection:2,protection:2,swift_sneak:3}]",
                 "item replace entity @a armor.feet with iron_boots[enchantments={fire_protection:2,protection:2,feather_falling:2,depth_strider:3,soul_speed:3}]",
-                "give @a wind_charge 16"
-            ]
+                "give @a wind_charge 16",
+            ],
         },
         {
-            "id": "dalhurst"
+            id: "dalhurst",
         },
         {
-            "id": "hydraphel_mines",
-            "items": [
+            id: "hydraphel_mines",
+            items: [
                 "give @a pumpkin_pie 8",
                 "give @a obsidian 32",
                 "give @a end_crystal 16",
@@ -132,24 +132,24 @@
                 "item replace entity @a armor.head with diamond_helmet[enchantments={protection:2,fire_protection:2,respiration:3,aqua_affinity:1}]",
                 "item replace entity @a armor.chest with diamond_chestplate[enchantments={protection:2,fire_protection:2}]",
                 "item replace entity @a armor.legs with diamond_leggings[enchantments={protection:2,fire_protection:2,swift_sneak:3}]",
-                "item replace entity @a armor.feet with diamond_boots[enchantments={protection:2,fire_protection:2,feather_falling:2,depth_strider:3,soul_speed:3}]"
-            ]
+                "item replace entity @a armor.feet with diamond_boots[enchantments={protection:2,fire_protection:2,feather_falling:2,depth_strider:3,soul_speed:3}]",
+            ],
         },
         {
-            "id": "pinkolson_farm"
+            id: "pinkolson_farm",
         },
         {
-            "id": "diamond_heights_mayor"
+            id: "diamond_heights_mayor",
         },
         {
-            "id": "hyperia_parliament",
-            "items": [
+            id: "hyperia_parliament",
+            items: [
                 "give @a cooked_mutton 12",
-                "give @a mace[damage=499,enchantments={breach:2,wind_burst:2},repair_cost=1000000,tooltip_display={hide_tooltip:true}]"
-            ]
+                "give @a mace[damage=499,enchantments={breach:2,wind_burst:2},repair_cost=1000000,tooltip_display={hide_tooltip:true}]",
+            ],
         },
         {
-            "id": "isuma"
-        }
-    ]
+            id: "isuma",
+        },
+    ],
 }
