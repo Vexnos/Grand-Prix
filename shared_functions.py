@@ -4,6 +4,7 @@ import requests
 from pathlib import Path
 from sys import argv
 from math import sqrt
+from nltk import edit_distance
 
 def get_distance(location, new_location):
     vertical = new_location[1] - location[1]
@@ -94,7 +95,6 @@ def import_course():
             checkpoint["id"] = random.choice(checkpoint_options)
         checkpoint_name = checkpoint["id"]
         if checkpoint_name not in checkpoints:
-            from nltk import edit_distance
             options = []
             for checkpoint in checkpoints:
                 if checkpoint.startswith(checkpoint_name) or checkpoint_name.startswith(checkpoint):
