@@ -109,7 +109,8 @@ def import_course():
                 message = f"Invalid checkpoint {checkpoint_name}. Suggested fixes: " + ", ".join(options)
             else:
                 message = f"Invalid checkpoint {checkpoint_name}"
-            assert False, message
+            print(f"\033[33m{message}\033[0m")
+            quit()
         checkpoint_data = checkpoints[checkpoint_name]
         for key in "name", "description", "advancement_icon", "lodestone":
             checkpoint[key] = checkpoint_data[key]
