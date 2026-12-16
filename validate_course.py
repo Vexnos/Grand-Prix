@@ -1,5 +1,6 @@
 import json5
 from pathlib import Path
+from sys import argv
 from shared_functions import import_course
 
 folder = Path('./courses/')
@@ -8,11 +9,14 @@ courses.remove('destinations')
 courses.remove('checkpoints')
 print(f'Available courses: {', '.join(courses)}')
 
-course_path = input('Course: ')
-with open(f'courses/{course_path}.json') as file:
+if len(argv) > 1:
+    course_path = argv[1]
+else:
+    course_path = input('Course: ')
+with open(f'courses/{course_path}.json5') as file:
     course = json5.load(file)
 
-with open('courses/checkpoints.json', 'r') as file:
+with open('courses/checkpoints.json5', 'r') as file:
     all_checkpoints = json5.load(file)
 
 all_checkpoints = [checkpoint['id'] for checkpoint in all_checkpoints]
