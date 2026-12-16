@@ -185,7 +185,7 @@ def compile_checkpoints(course):
             checkpoints_lines.append("title @s actionbar {text:\"Checkpoint!\",color:\"green\"}")
             checkpoints_lines.append(f"execute as @s at @s run playsound minecraft:entity.experience_orb.pickup master @s\n")
             checkpoints_lines.append("# Catchup Mechanic")
-            checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']}] speed 40 1 false")
+            checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']}] speed 50 1 false")
             checkpoints_lines.append(f"execute if score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']}] luck 20 0 true")
             checkpoints_lines.append(f"execute if score #mode gamemode matches 4 run effect give @a[tag=!{checkpoint['id']},tag=president] luck 20 0 true")
             checkpoints_lines.append("\n# Clear death tps")
@@ -350,4 +350,5 @@ if __name__ == "__main__":
     # Generate Nautilus Functions
     if players is not None:
         compile_nautilus(players)
-    
+
+    print('Course successfully generated.')
