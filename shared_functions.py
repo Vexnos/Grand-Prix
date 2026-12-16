@@ -74,7 +74,7 @@ def import_course():
 
     # Input Choice
     message = f"Please input the path to your course here (or select a preset: {presets}): "
-    path = f'{input(message).lower()}.json'
+    path = f'./courses/{input(message).lower()}.json'
     # Check the user hasn't entered nothing
     if len(path) == 0:
         print("You have not specificed a path, quitting...")
