@@ -712,6 +712,27 @@
         "advancement_icon": "cake"
     },
     {
+        "id": "kawaiin_islands",
+        "name": "Kawaiin Islands",
+        "description": "Reach the Kawaiin Islands",
+        "lodestone": [-4573, 99, 376],
+        "advancement_icon": "jungle_boat"
+    },
+    {
+        "id": "kawaiin_islands_tree",
+        "name": "Kawaiin Islands",
+        "description": "Reach the Kawaiin Islands",
+        "lodestone": [-4645, 103, 444],
+        "advancement_icon": "oak_leaves"
+    },
+    {
+        "id": "kawaiin_islands_secret_base",
+        "name": "Kawaiin Islands",
+        "description": "Uncover hidden secrets",
+        "lodestone": [-4509, 78, 487],
+        "advancement_icon": "wither_skeleton_skull"
+    },
+    {
         "id": "felora_beacon",
         "name": "Felora",
         "description": "Survive the Jungle",

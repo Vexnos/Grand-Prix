@@ -281,6 +281,13 @@
         ],
         "has_fire": false
     },
+    "kawaiin_islands": {
+        "checkpoints": [
+            "kawaiin_islands",
+            "kawaiin_islands_tree",
+            "kawaiin_islands_secret_base"
+        ]
+    },
     "felora" : {
         "checkpoints": [
             "felora_beacon",
