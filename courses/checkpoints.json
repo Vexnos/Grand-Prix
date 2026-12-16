@@ -423,6 +423,14 @@
         "advancement_icon": "bell"
     },
     {
+        "id": "biggerton_bar",
+        "name": "Biggerton",
+        "description": "Hear the legend of Herobrine",
+        "lodestone": [-389, 78, -1342],
+        "advancement_icon": "potion",
+        "potion_contents": "regeneration"
+    },
+    {
         "id": "clementine_house",
         "name": "Biggerton",
         "description": "Get attacked by bandits",

@@ -152,6 +152,7 @@
     "biggerton" : {
         "checkpoints": [
             "biggerton_bell",
+            "biggerton_bar",
             "clementine_house"
         ],
         "has_fire": false
