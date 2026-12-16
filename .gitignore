@@ -16,3 +16,5 @@ players.json
 # Features currently in testing
 /data/race/function/abilities/*
 /data/race/advancement/ability.json
+/courses/thalleous_velgrin.json
+/courses/felora_hyperia.json
