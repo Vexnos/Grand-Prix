@@ -1,0 +1,25 @@
+import json
+from pathlib import Path
+from shared_functions import import_course
+
+folder = Path('./courses/')
+courses = [f.name.replace('.json', '') for f in folder.iterdir() if f.is_file()]
+courses.remove('destinations')
+courses.remove('checkpoints')
+print(f'Available courses: {', '.join(courses)}')
+
+course_path = input('Course: ')
+with open(f'courses/{course_path}.json') as file:
+    course = json.load(file)
+
+with open('courses/checkpoints.json', 'r') as file:
+    all_checkpoints = json.load(file)
+
+all_checkpoints = [checkpoint['id'] for checkpoint in all_checkpoints]
+
+for checkpoint in course['checkpoints']:
+    if checkpoint['id'] not in all_checkpoints:
+        print(f'{checkpoint["id"]} is an invalid checkpoint.')
+        quit()
+
+print('All checkpoints successfully validated.')
