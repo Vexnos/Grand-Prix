@@ -2,6 +2,7 @@ import json
 import random
 import requests
 from pathlib import Path
+from sys import argv
 from math import sqrt
 
 def get_distance(location, new_location):
@@ -70,18 +71,19 @@ def import_course():
     preset_courses = [f.name.replace('.json', '') for f in course_dir.iterdir() if f.is_file()]
     preset_courses.remove('destinations')
     preset_courses.remove('checkpoints')
+    preset_courses.sort()
     presets = ", ".join(preset_courses)
-
-    # Input Choice
     message = f"Please input the path to your course here (or select a preset: {presets}): "
-    path = f'./courses/{input(message).lower()}.json'
-    # Check the user hasn't entered nothing
-    if len(path) == 0:
-        print("You have not specificed a path, quitting...")
-        return
-    # Check if path is in presets dictionary
-    if path in preset_courses:
-        path = preset_courses[path]
+
+    if len(argv) > 1:
+        path = argv[1]
+    else: path = ""
+    while path not in preset_courses:
+        if path != "":
+            print(f"{path} is invalid")
+        path = input(message)
+
+    path = f'./courses/{path}.json'
     with open(path, "r") as file:
         course = json.load(file)
     with open("courses/destinations.json") as file:
@@ -90,7 +92,25 @@ def import_course():
         if "type" in checkpoint and checkpoint["type"] == "random":
             checkpoint_options = destinations[checkpoint["id"]]["checkpoints"]
             checkpoint["id"] = random.choice(checkpoint_options)
-        checkpoint_data = checkpoints[checkpoint["id"]]
+        checkpoint_name = checkpoint["id"]
+        if checkpoint_name not in checkpoints:
+            from nltk import edit_distance
+            options = []
+            for checkpoint in checkpoints:
+                if checkpoint.startswith(checkpoint_name) or checkpoint_name.startswith(checkpoint):
+                    options.append((1, checkpoint))
+                    continue
+                distance = edit_distance(checkpoint_name, checkpoint)
+                if distance <= 5:
+                    options.append((distance, checkpoint))
+            if len(options) > 0:
+                options.sort()
+                options = [option for distance, option in options[:5]]
+                message = f"Invalid checkpoint {checkpoint_name}. Suggested fixes: " + ", ".join(options)
+            else:
+                message = f"Invalid checkpoint {checkpoint_name}"
+            assert False, message
+        checkpoint_data = checkpoints[checkpoint_name]
         for key in "name", "description", "advancement_icon", "lodestone":
             checkpoint[key] = checkpoint_data[key]
         checkpoint["dimension"] = checkpoint_data["dimension"] if "dimension" in checkpoint_data else "overworld"
@@ -127,6 +147,8 @@ PORTALS = {
         "exit_portal": [-1083, 54, -524]
     }
 }
+
+COST_PER_M = 0.042
 
 with open("courses/checkpoints.json") as file:
     checkpoint_data = json.load(file)

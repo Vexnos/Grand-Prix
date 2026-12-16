@@ -1,9 +1,7 @@
 import json
 import random
 from math import exp
-from shared_functions import import_course, get_length, get_checkpoint_locations, get_distance
-
-COST_PER_M = 0.042
+from shared_functions import import_course, get_length, get_checkpoint_locations, get_distance, COST_PER_M
 
 def matches(modifier, checkpoint):
     match modifier["type"]:
