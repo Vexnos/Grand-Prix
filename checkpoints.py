@@ -37,6 +37,16 @@ def get_frame(checkpoint, nxt):
     else:
         return "task"
 
+def get_emoji(checkpoints, nxt, index):
+    if len(checkpoints) - 1 == index:
+        return "⚐"
+    elif nxt["dimension"] == "the_nether":
+        return "🔥"
+    elif nxt["dimension"] == "the_end":
+        return "☄"
+    else:
+        return "☆"
+
 # Compile Advancements
 def compile_advancements(course):
     clear_folder(ADVANCEMENTS_PATH) # Delete old advancements
@@ -135,6 +145,7 @@ def compile_checkpoints(course):
     os.makedirs(f"{CHECKPOINTS_PATH}/mount_items")
 
     # Compile Individual Checkpoint Functions
+    index = 1 # To track for compass emojis
     for previous, checkpoint, nxt in previous_and_next(course["checkpoints"]):
         x, y, z = checkpoint['lodestone']
         y += 2
@@ -160,11 +171,13 @@ def compile_checkpoints(course):
                 data = PORTALS[nxt['dimension']]
                 x, y, z = data['lodestone']
                 color = data['color']
-                checkpoints_lines.append("give @s compass[lodestone_tracker={target:{dimension:\"overworld\"" + f",pos:[I; {x}, {y}, {z}]" + "}},custom_name={text:\"☆ " + data['name'] + " ☆\",color:\"" + color + "\",italic:false}]")
+                nxt_emoji = get_emoji(course["checkpoints"], nxt, index)
+                checkpoints_lines.append("give @s compass[lodestone_tracker={target:{dimension:\"overworld\"" + f",pos:[I; {x}, {y}, {z}]" + "}},custom_name={text:\"" + f"{nxt_emoji} " + data['name'] + f" {nxt_emoji}\",color:\"" + color + "\",italic:false}]")
             if "color" in nxt:
                 color = nxt['color']
             x, y, z = nxt['lodestone']
-            checkpoints_lines.append("give @s compass[lodestone_tracker={target:{dimension:\"" + nxt['dimension'] + f"\",pos:[I; {x}, {y}, {z}]" + "}},custom_name={text:\"☆ " + nxt['name'] + " ☆\",color:\"" + color + "\",italic:false}]\n")
+            nxt_emoji = get_emoji(course["checkpoints"], nxt, index)
+            checkpoints_lines.append("give @s compass[lodestone_tracker={target:{dimension:\"" + nxt['dimension'] + f"\",pos:[I; {x}, {y}, {z}]" + "}},custom_name={text:\"" + f"{nxt_emoji} " + nxt['name'] + f" {nxt_emoji}\",color:\"" + color + "\",italic:false}]\n")
             checkpoints_lines.append("# Checkpoint score")
             checkpoints_lines.append("scoreboard players add @s checkpoints 1\n")
             if "items" in checkpoint:
@@ -194,6 +207,7 @@ def compile_checkpoints(course):
             checkpoints_lines.append("kill @e[type=item,nbt={Item:{id:\"minecraft:nether_star\",components:{\"minecraft:custom_data\":{deathtp:\"yes\"}}}}]")
         with open(f"{CHECKPOINTS_PATH}{checkpoint['id']}.mcfunction", "w") as file:
             file.write("\n".join(checkpoints_lines))
+        index += 1
 
     # Compile Verify Functions
     for previous, checkpoint, nxt in previous_and_next(course["checkpoints"]):
@@ -271,8 +285,15 @@ def compile_setup_function(course):
     color = "gold"
     if "color" in first_checkpoint:
         color = first_checkpoint['color']
+    if first_checkpoint['dimension'] != "overworld":
+        data = PORTALS[first_checkpoint['dimension']]
+        x, y, z = data['lodestone']
+        color = data['color']
+        nxt_emoji = get_emoji(course["checkpoints"], first_checkpoint, 0)
+        result.append("give @s compass[lodestone_tracker={target:{dimension:\"overworld\"" + f",pos:[I; {x}, {y}, {z}]" + "}},custom_name={text:\"" + f"{nxt_emoji} " + data['name'] + f" {nxt_emoji}\",color:\"" + color + "\",italic:false}]")
     x, y, z = first_checkpoint['lodestone']
-    result.append("give @a compass[lodestone_tracker={target:{dimension:\"" + first_checkpoint['dimension'] + f"\",pos:[I; {x}, {y}, {z}]" + "}},custom_name={text:\"☆ " + first_checkpoint['name'] + " ☆\",color:\"" + color + "\",italic:false}]")
+    checkpoint_emoji = get_emoji(course["checkpoints"], first_checkpoint, 0)
+    result.append("give @a compass[lodestone_tracker={target:{dimension:\"" + first_checkpoint['dimension'] + f"\",pos:[I; {x}, {y}, {z}]" + "}},custom_name={text:\"" + f"{checkpoint_emoji} " + first_checkpoint['name'] + f" {checkpoint_emoji}\",color:\"" + color + "\",italic:false}]")
     if len(course["initial_items"]) > 0:
         for item in course["initial_items"]:
             result.append(item)
