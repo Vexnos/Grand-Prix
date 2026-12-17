@@ -51,11 +51,17 @@
             id: "leewa_well",
         },
         {
+            id: "underwood",
+        },
+        {
             id: "etherea_tower",
             items: [
                 "item replace entity @a armor.chest with iron_chestplate",
                 "item replace entity @a armor.feet with iron_boots",
             ],
+        },
+        {
+            id: "tabora_crags",
         },
         {
             id: "twin_pass",
