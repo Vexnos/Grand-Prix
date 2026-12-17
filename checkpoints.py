@@ -198,11 +198,18 @@ def compile_checkpoints(course):
             checkpoints_lines.append("# Titles")
             checkpoints_lines.append("title @s actionbar {text:\"Checkpoint!\",color:\"green\"}")
             checkpoints_lines.append(f"execute as @s at @s run playsound minecraft:entity.experience_orb.pickup master @s\n")
+
+            # Catchup Mechanic
             checkpoints_lines.append("# Catchup Mechanic")
+            checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']},predicate=!race:is_in_{checkpoint['dimension']}] speed 40 1 false") # Give speed to players not in the same dimension
             checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']},distance=35..74] speed 40 1 false")
             checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']},distance=75..149] speed 60 2 false")
             checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']},distance=150..299] speed 60 3 false")
             checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']},distance=300..] speed 60 4 false")
+            if previous is not None:
+                checkpoints_lines.append(f"execute unless score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']},tag=!{previous['id']}] speed 60 4 false")
+
+            # Catchup Mechanic for other modes
             checkpoints_lines.append(f"execute if score #mode gamemode matches 2 run effect give @a[tag=!{checkpoint['id']},distance=30..] luck 20 0 true")
             checkpoints_lines.append(f"execute if score #mode gamemode matches 4 run effect give @a[tag=!{checkpoint['id']},tag=president,distance=30..] luck 20 0 true")
             checkpoints_lines.append("\n# Clear death tps")
