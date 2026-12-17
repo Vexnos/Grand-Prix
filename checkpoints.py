@@ -43,7 +43,7 @@ def get_emoji(checkpoints, nxt, index):
     elif nxt["dimension"] == "the_nether":
         return "🔥"
     elif nxt["dimension"] == "the_end":
-        return "☄"
+        return "⏼"
     else:
         return "☆"
 
