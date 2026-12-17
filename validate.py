@@ -1,10 +1,10 @@
-import json
+import json5
 from shared_functions import checkpoints
 
 seen = set()
 
-with open("courses/destinations.json") as file:
-  data = json.load(file)
+with open("courses/destinations.json5") as file:
+  data = json5.load(file)
 
 for item in data.values():
   for checkpoint in item["checkpoints"]:
