@@ -244,7 +244,7 @@ def compile_setup_function(course):
     place_checkpoints.append("forceload remove all")
     place_checkpoints.append("execute in minecraft:overworld run forceload add -302 -4283")
     place_checkpoints.append("execute as @a at @s run playsound minecraft:entity.experience_orb.pickup master @s")
-    place_checkpoints.append("title @a actionbar {text:\"Setup Complete!\",color:\"green\"}")
+    place_checkpoints.append('title @a actionbar {text:"' + f'{course["name"]} Setup Complete!' + '",color:"green"}')
     setup.append("schedule function race:setup/place_checkpoints 10s") # Schedule the place_checkpoints function after 10s
     # Write to files
     with open("data/race/function/setup/setup.mcfunction", "w") as file:
