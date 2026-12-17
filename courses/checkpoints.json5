@@ -455,10 +455,9 @@
     {
         id: "tabora_crags",
         name: "Tabora Crags",
-        description: "Make Bad Deals",
-        lodestone: [-1463, 19, -804],
-        advancement_icon: "carrot_on_a_stick",
-        custom_model_data: 2,
+        description: "Descend the Ravine",
+        lodestone: [-1405, 21, -793],
+        advancement_icon: "mossy_cobblestone",
     },
     {
         id: "badlands",
