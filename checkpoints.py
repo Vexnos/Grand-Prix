@@ -383,4 +383,4 @@ if __name__ == "__main__":
     if players is not None:
         compile_nautilus(players)
 
-    print('Course successfully generated.')
+    print(f'Course {course["name"]} successfully generated.')
