@@ -1130,6 +1130,22 @@
         advancement_icon: "ender_pearl",
     },
     {
+        id: "the_end_floating_tower",
+        name: "The End Domain",
+        description: "Ascend the Islands",
+        dimension: "the_end",
+        lodestone: [-1022, 180, -726],
+        advancement_icon: "end_crystal"
+    },
+    {
+        id: "the_end_landing_pad",
+        name: "The End Domain",
+        description: "Dodge the Dragons",
+        dimension: "the_end",
+        lodestone: [-1086, 165, -705],
+        advancement_icon: "dragon_breath"
+    },
+    {
         id: "nazgard_vault",
         name: "Nazgard",
         description: "Break into the Vault",
