@@ -93,7 +93,7 @@
             ],
         },
         {
-            id: "the_end_trials",
+            id: "the_end_floating_tower",
             items: [
                 "give @a ender_pearl 3",
             ],
