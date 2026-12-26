@@ -130,7 +130,7 @@
     {
         id: "frostburn",
         name: "Frostburn",
-        description: "Freeze to Death",
+        description: "Escape the Blizzard",
         lodestone: [-123, 74, -4474],
         advancement_icon: "blue_ice",
     },
